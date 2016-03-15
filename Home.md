@@ -1,9 +1,10 @@
-Some images that we have captured during our progress (hover to see the title text):
+Some images that we have captured during our progress (hover to see the title text)
 ========
 
 ##### Lock Box (final product):
 
 ![alt text](https://github.com/ctribe/HiFiAudio/blob/master/images/IMG_3361.png "Switch Mode Power Supply")
+test
 
 ![alt text](https://github.com/ctribe/HiFiAudio/blob/master/images/IMG_3460.png "Power Amplifier")
 
