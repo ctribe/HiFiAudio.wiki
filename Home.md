@@ -1,4 +1,4 @@
-Some images that we have captured during our progress (hover to see the title text)
+Some images that we have captured during our progress
 ========
 
 ##### Audio Amplifier (final product):
