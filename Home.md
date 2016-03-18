@@ -1,6 +1,6 @@
 
 
-##### Audio Amplifier (final product):
+##### Audio Amplifier:
 
 ![alt text](https://github.com/ctribe/HiFiAudio/blob/master/images/IMG_3361.png "Switch Mode Power Supply")
 Power supply has 4 outputs +/- 40V and 10-20V adjustable 
